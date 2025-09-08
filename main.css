@@ -1,0 +1,40 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    font-size: 16px;
+}
+body {
+    background: #000;
+    color: #fff;
+}
+button {
+    font: inherit;
+    color: inherit;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+play-button {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.button {
+    padding: 1.5rem;
+    font-size: 3rem;
+    background: #FCB514;
+    border-radius: 1.2rem;
+}
+.button:active {
+    transform: scale(0.95);
+}
+
+.audio {
+    display: none;
+}
